@@ -1,7 +1,6 @@
 # Environment Setup
 **First week in SYS-255**
 
-
 * First I connected to Vsphere vcenter and found the VMs I will be working with this semester. At first, I did not have access to these VMs, but after emailing cyber admin, I was able to have access.
 ![](https://cdn.discordapp.com/attachments/251099589677940737/1197783344583290972/image.png?ex=65bc85ab&is=65aa10ab&hm=7d8a4861ac27164f11cbe5229ec6320f851d2de4a2fe779621ea6b444171628a&)
 
@@ -30,3 +29,14 @@
 
 * I logged in and out into the account to show that it worked.
 ![](https://cdn.discordapp.com/attachments/251099589677940737/1197810460309860452/image.png?ex=65bc9eeb&is=65aa29eb&hm=d07fd3d366624a48d12be2ddf5565c8c5c5b2468b569f5827e3ab03ea6ad01fb&)
+
+* I then changed the Ipv4 configuration settings to match the proper config
+![](https://cdn.discordapp.com/attachments/251099589677940737/1197811361971974204/image.png?ex=65bc9fc2&is=65aa2ac2&hm=6f5757056cea08b38f75c4acfa47e545236eb142630990311f8396e2f5d29432&)
+
+* I had a little trouble accessing pfsense. But figured out that I just needed to "validate upon exit" for the network configuration.
+![](https://cdn.discordapp.com/attachments/251099589677940737/1197812939554558013/image.png?ex=65bca13b&is=65aa2c3b&hm=a0bf111261210fce1509f851375535ba756cf737108feaa22d68b87771eccb3b&)
+
+* Then I went through the setup wizard and successfully set everything up.
+![](https://cdn.discordapp.com/attachments/251099589677940737/1197814288249790485/image.png?ex=65bca27c&is=65aa2d7c&hm=f63ace082da51322bfd13c4f18f15d6f7047bf619603ed087cff144274439827&)
+
+* After completing all the setup, I completed the deliverables in my lab document successfully. This lab was mostly an easy lab, but I did have a little issue with internet connection to pfsense earlier in the lab which was fixed in minutes. I am excited to see what I will be doing in this environment. 
