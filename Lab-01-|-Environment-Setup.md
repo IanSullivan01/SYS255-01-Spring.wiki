@@ -25,4 +25,8 @@
 
 ![](https://cdn.discordapp.com/attachments/251099589677940737/1197806605840949309/image.png?ex=65bc9b55&is=65aa2655&hm=dfe99263269b20842cd8c32fc8fd70c275c9a9d232f250e90188d9ea4a0d8bdb&)
 
-*g
+* Then I added that user to the administrator group
+![](https://cdn.discordapp.com/attachments/251099589677940737/1197807349222625290/image.png?ex=65bc9c06&is=65aa2706&hm=8599a038405440915d50618b65ee8b47221d7e1474622be8c8bd5ee62d0aecf6&)
+
+* I logged in and out into the account to show that it worked.
+![](https://cdn.discordapp.com/attachments/251099589677940737/1197810460309860452/image.png?ex=65bc9eeb&is=65aa29eb&hm=d07fd3d366624a48d12be2ddf5565c8c5c5b2468b569f5827e3ab03ea6ad01fb&)
