@@ -22,7 +22,6 @@
 ![](https://cdn.discordapp.com/attachments/251099589677940737/1197805501447143464/image.png?ex=65bc9a4d&is=65aa254d&hm=21ad05ef2600a6f2a13ecf28d1a5ad2488158949a6f66cf0f7e656048f5dac25&)
 
 * Next I created a new user
-
 ![](https://cdn.discordapp.com/attachments/251099589677940737/1197806605840949309/image.png?ex=65bc9b55&is=65aa2655&hm=dfe99263269b20842cd8c32fc8fd70c275c9a9d232f250e90188d9ea4a0d8bdb&)
 
 *g
