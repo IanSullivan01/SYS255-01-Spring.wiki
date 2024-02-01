@@ -23,4 +23,10 @@
 * After installing and restarting my PC, I also added a new forest and named the root domain ian.local and installed that.
 ![](https://cdn.discordapp.com/attachments/251099589677940737/1202440285410435103/image.png?ex=65cd76c8&is=65bb01c8&hm=34232b2ec540667b9acb67579e7f0d71b54a96b235999df092ccd2b02d0a56de&)
 
+* After another long restart, I added fw01-ian to my forward lookup zone
+![](https://cdn.discordapp.com/attachments/251099589677940737/1202443952532496424/image.png?ex=65cd7a32&is=65bb0532&hm=e83aff604a46eeb1d911ebedc32e0b3e23ff8755e0abbf82206502ed1d3290df&)
+
+* But first I needed to creat a reverse lookup zone
+![](https://cdn.discordapp.com/attachments/251099589677940737/1202444384612782080/image.png?ex=65cd7a99&is=65bb0599&hm=b1313f43c7981e63df8b9ac542d6f760b39452981de0bb49951ac2abfa679f9e&)
+
 * 
