@@ -8,6 +8,7 @@
 ![](https://cdn.discordapp.com/attachments/251099589677940737/1202433206431911947/image.png?ex=65cd7030&is=65bafb30&hm=c6a843da9b6c6f087cb1cc4e2361c0eb0c45d5f24fd538a87b1dbfb45e4fc6f6&)
 
 * I changed the ipv4 configuration to the correct one
+
 ![](https://cdn.discordapp.com/attachments/251099589677940737/1202433660003811358/image.png?ex=65cd709c&is=65bafb9c&hm=5ec1752e6e8f89a5386a5b1f8fce28c5e2bdc80a7ab329272f510fe764d6338a&)
 
 * Then I changed the name of ad01 to be ad01-ian
