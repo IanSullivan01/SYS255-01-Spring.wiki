@@ -33,6 +33,7 @@
 ![](https://cdn.discordapp.com/attachments/251099589677940737/1202444872779571200/image.png?ex=65cd7b0e&is=65bb060e&hm=94d3495818323c3d858efe296e9174dfe91b7d061762ce96cb875e0a5efa8575&)
 
 * Then I created a new AD DS user
+
 ![](https://cdn.discordapp.com/attachments/251099589677940737/1202445498200498226/image.png?ex=65cd7ba3&is=65bb06a3&hm=a32eaf87a03e2c1a09ae308e87685254c905061ccfd40c7dfedb0301166dcee6&)
 
 * I created added the admin account to the domain admin groups and added another user without domain admin access.
