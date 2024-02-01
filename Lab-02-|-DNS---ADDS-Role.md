@@ -29,4 +29,24 @@
 * But first I needed to creat a reverse lookup zone
 ![](https://cdn.discordapp.com/attachments/251099589677940737/1202444384612782080/image.png?ex=65cd7a99&is=65bb0599&hm=b1313f43c7981e63df8b9ac542d6f760b39452981de0bb49951ac2abfa679f9e&)
 
-* 
+* They were both successfully added
+![](https://cdn.discordapp.com/attachments/251099589677940737/1202444872779571200/image.png?ex=65cd7b0e&is=65bb060e&hm=94d3495818323c3d858efe296e9174dfe91b7d061762ce96cb875e0a5efa8575&)
+
+* Then I created a new AD DS user
+![](https://cdn.discordapp.com/attachments/251099589677940737/1202445498200498226/image.png?ex=65cd7ba3&is=65bb06a3&hm=a32eaf87a03e2c1a09ae308e87685254c905061ccfd40c7dfedb0301166dcee6&)
+
+* I created added the admin account to the domain admin groups and added another user without domain admin access.
+![](https://cdn.discordapp.com/attachments/251099589677940737/1202446147353051227/image.png?ex=65cd7c3d&is=65bb073d&hm=f8c30016e924eff476bc25daab501a8aa960a73c76995ca9121ccb9da3460adc&)
+
+* I then changed wks01's network configuration's DNS server to match ad01's that I made
+![](https://cdn.discordapp.com/attachments/251099589677940737/1202447000545665044/image.png?ex=65cd7d09&is=65bb0809&hm=996ffafa0f9c9866aefc542fe58838937f1d02af55af9924ac1a1355563ba1be&)
+
+* I attempted to prove that everything was connected, only for it not to be. Then I realized that it changed the DNS of wks01 back to 10.0.5.2 after restarting, so I fixed that and it worked.
+![](https://cdn.discordapp.com/attachments/251099589677940737/1202449726822420520/image.png?ex=65cd7f93&is=65bb0a93&hm=8d1e9eac7065a13dacf4df81aa6b4972bba9a05014b14dffc10b40eed27b045a&)
+
+* I then changed what member wks01 is from
+![](https://cdn.discordapp.com/attachments/251099589677940737/1202450438369054760/image.png?ex=65cd803c&is=65bb0b3c&hm=2b01d461c8cac34ab70aaafddd3e45a255f50acc6fd014176b3a8d31b0fdcca3&)
+
+![](https://cdn.discordapp.com/attachments/251099589677940737/1202450822076833813/image.png?ex=65cd8098&is=65bb0b98&hm=b980b09c869220bdc3536444419169bac713bb11bcdbbc8274092da4f89fca06&)
+
+Overall this was a nice lab. There were very minor stuck points. But for the most part, it all made sense and I was able to follow easily
