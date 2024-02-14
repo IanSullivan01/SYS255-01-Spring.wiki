@@ -13,6 +13,7 @@
 ![image](https://github.com/IanSullivan01/SYS255-01-Spring/assets/97916039/b781cdf9-7218-459d-8b4b-08273210c16a)
 
 * I then changed the configuration files of dhcp and saved it
+
 ![image](https://github.com/IanSullivan01/SYS255-01-Spring/assets/97916039/7c0bfe46-8ff0-43fe-b951-ac70bd715287)
 
 * I then started dpchd and checked that it was running
@@ -22,6 +23,7 @@
 ![image](https://github.com/IanSullivan01/SYS255-01-Spring/assets/97916039/9a2f5dfe-ce75-4507-9110-c25c180a80ee)
 
 * I then added dhcp as a service in the firewall
+
 ![image](https://github.com/IanSullivan01/SYS255-01-Spring/assets/97916039/ac4a43e2-1873-4a90-94b3-f9f5e07cbce6)
 
 * I changed the wks01 network properties from static to dynamic. (I saved the old static properties just in case)
