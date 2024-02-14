@@ -8,3 +8,7 @@
 
 * After a long time of thinking I was getting my password wrong. I fixed my prompt and ssh'd to dhcp01-ian
 ![](https://media.discordapp.net/attachments/251099589677940737/1207182138668224573/image.png?ex=65deb6fa&is=65cc41fa&hm=3f9eaa6e6791bfd5917bcde9de94db40987f99f02c35c3956262dd2ed945b2a4&=&format=webp&quality=lossless&width=772&height=626)
+
+* I then installed DHCP
+![](
+![image](https://github.com/IanSullivan01/SYS255-01-Spring/assets/97916039/b781cdf9-7218-459d-8b4b-08273210c16a)
