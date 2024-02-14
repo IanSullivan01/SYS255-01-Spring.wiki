@@ -1,6 +1,8 @@
 # Linux DHCP Lab
 **Learning about how to properly setup DHCP service on Linux machine through PuTTy**
 
+* Overall, this was a little bit of a tough lab. I got stuck on some things that were unfortunate like not having a web browser on ad01 and not doing the correct commands. But I got it done.
+
 * First I made sure that the IE Enhanced Security Configuration was turned off
 ![](https://media.discordapp.net/attachments/251099589677940737/1207171691092906086/image.png?ex=65dead3f&is=65cc383f&hm=9e3a51e86b30d987e67036486b2befa4e5d4ae42b163cbd29c81a09c995a28bd&=&format=webp&quality=lossless)
 
@@ -29,5 +31,15 @@
 * I changed the wks01 network properties from static to dynamic. (I saved the old static properties just in case)
 ![image](https://github.com/IanSullivan01/SYS255-01-Spring/assets/97916039/c4dcf530-29e9-45b8-9cc7-231aef81d1e9)
 ![image](https://github.com/IanSullivan01/SYS255-01-Spring/assets/97916039/df1a3534-c7cc-4b56-8edc-6e063ae524f4)
+
+* Deliverable 5:
+* 1. DHCP Discover packets:
+![image](https://github.com/IanSullivan01/SYS255-01-Spring/assets/97916039/d29991d1-0ad2-4649-bebf-a48b2946a14d)
+
+* 2. DHCP Offer packets:
+![image](https://github.com/IanSullivan01/SYS255-01-Spring/assets/97916039/a54e649a-452c-4352-a931-2da8bd1bba34)
+
+* 3. DHCP Request Packets:
+![image](https://github.com/IanSullivan01/SYS255-01-Spring/assets/97916039/eb7f1248-e3b2-4a85-99c0-64d9dc2a8a71)
 
 
