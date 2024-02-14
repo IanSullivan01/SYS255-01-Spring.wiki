@@ -34,7 +34,7 @@
 
 * Deliverable 5:
 * 1. DHCP Discover packets:
-![image](https://github.com/IanSullivan01/SYS255-01-Spring/assets/97916039/d29991d1-0ad2-4649-bebf-a48b2946a14d)
+![image](https://github.com/IanSullivan01/SYS255-01-Spring/assets/97916039/9df1841b-eed8-46fc-9fcd-19889eabbd28)
 
 * 2. DHCP Offer packets:
 ![image](https://github.com/IanSullivan01/SYS255-01-Spring/assets/97916039/a54e649a-452c-4352-a931-2da8bd1bba34)
