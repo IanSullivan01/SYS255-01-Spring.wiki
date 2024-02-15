@@ -76,4 +76,12 @@
 * This clears the read/write from the group
 ![image](https://github.com/IanSullivan01/SYS255-01-Spring/assets/97916039/6dd6afdb-710d-478a-8f3b-d5977588ce4a)
 
-* 
+* 777 = read write execute
+![image](https://github.com/IanSullivan01/SYS255-01-Spring/assets/97916039/c3cc5a19-eaf1-4d1e-b7c6-7699e37a30cc)
+
+* We removed read write from group because read = 4 write = 2. 2+4 = 6. dash is 0. that's what 600 is
+![image](https://github.com/IanSullivan01/SYS255-01-Spring/assets/97916039/eab80ccc-a868-4e1c-980e-82508e6b2580)
+
+* This is how this is displayed
+![image](https://github.com/IanSullivan01/SYS255-01-Spring/assets/97916039/783a119f-2250-457d-a655-e5e19c57fa5b)
+
