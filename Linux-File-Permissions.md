@@ -2,6 +2,7 @@
 ** Learning about Linux file permissions and how they interact with one another**
 
 * First I added the user
+
 ![image](https://github.com/IanSullivan01/SYS255-01-Spring/assets/97916039/81ed4817-9b30-4573-a2a1-97422d250a26)
 
 * I then added a password for bob and created fred and alice
