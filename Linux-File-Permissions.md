@@ -15,6 +15,7 @@
 ![image](https://github.com/IanSullivan01/SYS255-01-Spring/assets/97916039/7adf2c8b-b4bd-4b93-90ff-3309d3e9e632)
 
 * I created accounting
+
 ![image](https://github.com/IanSullivan01/SYS255-01-Spring/assets/97916039/d2dba2da-1ef2-43eb-a48e-4924219766c7)
 
 * I swapped over to alice, created a file, and viewed it with cat
