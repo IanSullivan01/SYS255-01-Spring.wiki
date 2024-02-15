@@ -1,5 +1,5 @@
 * Securing SSH Assignment
-** Figuring out how to disable SSH root user access to dhcp01**
+**Figuring out how to disable SSH root user access to dhcp01**
 
 * First I ssh'd over to dhcp01
 
