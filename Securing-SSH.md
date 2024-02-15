@@ -2,6 +2,7 @@
 ** Figuring out how to disable SSH root user access to dhcp01**
 
 * First I ssh'd over to dhcp01
+
 ![image](https://github.com/IanSullivan01/SYS255-01-Spring/assets/97916039/2fcfa58d-52e3-4dcb-9ca9-c1d6810d4991)
 
 * Then I opened a nano prompt to edit /etc/ssh/sshd_config file 
