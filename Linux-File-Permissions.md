@@ -55,6 +55,7 @@
 ![image](https://github.com/IanSullivan01/SYS255-01-Spring/assets/97916039/eb7a360e-8ade-4bf5-b8ac-d8fa442f5c7a)
 
 * Bob can write a file
+
 ![image](https://github.com/IanSullivan01/SYS255-01-Spring/assets/97916039/b208f59c-5c64-484f-8422-2941a92b5a1c)
 
 * Bob doesn't have writing priv
