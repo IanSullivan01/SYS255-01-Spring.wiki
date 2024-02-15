@@ -51,3 +51,18 @@
 * So now charlie doesn't have access
 ![image](https://github.com/IanSullivan01/SYS255-01-Spring/assets/97916039/47f95c77-e52e-49f5-a2a3-409d8f25e420)
 
+* Here you can see what groups you are in
+![image](https://github.com/IanSullivan01/SYS255-01-Spring/assets/97916039/eb7a360e-8ade-4bf5-b8ac-d8fa442f5c7a)
+
+* Bob can write a file
+![image](https://github.com/IanSullivan01/SYS255-01-Spring/assets/97916039/b208f59c-5c64-484f-8422-2941a92b5a1c)
+
+* Bob doesn't have writing priv
+![image](https://github.com/IanSullivan01/SYS255-01-Spring/assets/97916039/eb8c11b7-6ce3-4357-b55b-5666d185cfdf)
+
+* To give bob access to change alice's file, change the alice group to accounting
+![image](https://github.com/IanSullivan01/SYS255-01-Spring/assets/97916039/a077a4a7-43a5-4c6b-9f6a-2317cd047780)
+
+* Group has been changed to accounting for alicefile.txt
+![image](https://github.com/IanSullivan01/SYS255-01-Spring/assets/97916039/7cc34408-d96e-466a-b9a0-dc84b115ff37)
+
