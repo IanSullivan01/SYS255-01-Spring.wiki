@@ -30,3 +30,24 @@
 * Here I changed the group of accounting directory to accounting
 ![image](https://github.com/IanSullivan01/SYS255-01-Spring/assets/97916039/e80c4148-68e3-4206-94a2-546c3933a57c)
 
+* Alice although is in the group of accounting, cannot write to accounting because it is not writable
+![image](https://github.com/IanSullivan01/SYS255-01-Spring/assets/97916039/8dbbf2cd-3ae5-4312-8702-52b4f0193c65)
+
+* Now we made it so accounting group members are able to write to accounting
+![image](https://github.com/IanSullivan01/SYS255-01-Spring/assets/97916039/1442729a-51d4-43c2-bda6-ac404bbb6d5a)
+
+* Now it worked
+![image](https://github.com/IanSullivan01/SYS255-01-Spring/assets/97916039/60507e6a-d8ba-4036-bd51-210dddf6c05c)
+
+* Charlie can see whats in accounting. He shouldn't. Lets change that
+![image](https://github.com/IanSullivan01/SYS255-01-Spring/assets/97916039/26d4c46f-119d-4187-a63b-43e3ddaef921)
+
+* Even though its owned by accounting, everyone else (the last 3 letters) can read and execute
+![image](https://github.com/IanSullivan01/SYS255-01-Spring/assets/97916039/f7a362a1-810e-4bbb-b065-f9ec12acc8df)
+
+* Now it is edited where no one can read or execute to the accounting directory
+![image](https://github.com/IanSullivan01/SYS255-01-Spring/assets/97916039/80b1ae88-2289-4f20-9260-c8780787f73f)
+
+* So now charlie doesn't have access
+![image](https://github.com/IanSullivan01/SYS255-01-Spring/assets/97916039/47f95c77-e52e-49f5-a2a3-409d8f25e420)
+
