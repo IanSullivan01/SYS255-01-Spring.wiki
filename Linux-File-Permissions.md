@@ -67,10 +67,13 @@
 * Group has been changed to accounting for alicefile.txt
 ![image](https://github.com/IanSullivan01/SYS255-01-Spring/assets/97916039/7cc34408-d96e-466a-b9a0-dc84b115ff37)
 
-* Alice was able to clear the "everyone can read" flag from her file and her's only because shes owner. "o = other, - = remove, * = all files in directory"
+* Alice was able to clear the "everyone can read" flag from her file and her's only because shes owner. "o = other, - = remove, + = add, * = all files in directory"
 ![image](https://github.com/IanSullivan01/SYS255-01-Spring/assets/97916039/650f835e-f008-4513-93ae-cafa0bedeed5)
 
 * Bob can write to the file
 ![image](https://github.com/IanSullivan01/SYS255-01-Spring/assets/97916039/2bc0381f-94d9-468e-88c6-33c7d28317b5)
+
+* This clears the read/write from the group
+![image](https://github.com/IanSullivan01/SYS255-01-Spring/assets/97916039/6dd6afdb-710d-478a-8f3b-d5977588ce4a)
 
 * 
