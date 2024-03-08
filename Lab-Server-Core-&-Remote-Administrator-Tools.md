@@ -68,7 +68,6 @@
 * I then targetted the Sales-Users group
 
 ![image](https://github.com/IanSullivan01/SYS255-01-Spring/assets/97916039/24626b7e-a89c-4d84-8f12-a8d8b454be6a)
-![image](https://github.com/IanSullivan01/SYS255-01-Spring/assets/97916039/46e0f601-a5d7-4710-95c0-97627e941e6e)
 
 
 * 
