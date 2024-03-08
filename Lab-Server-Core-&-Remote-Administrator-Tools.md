@@ -70,5 +70,10 @@
 ![image](https://github.com/IanSullivan01/SYS255-01-Spring/assets/97916039/24626b7e-a89c-4d84-8f12-a8d8b454be6a)
 
 
-* 
+* Here it is linked to the groups
+
+![image](https://github.com/IanSullivan01/SYS255-01-Spring/assets/97916039/6934d613-bcdd-4825-88fa-ce02d94e89aa)
+
+
+* Even after I believe I did everything right, there may be issues with the firewall because it is not working.
 
