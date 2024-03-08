@@ -45,5 +45,31 @@
 * Now I am adding a SMB quick share to FS01
 
 ![image](https://github.com/IanSullivan01/SYS255-01-Spring/assets/97916039/d652d66b-6046-43a6-98e1-f29b19faa6f1)
+![image](https://github.com/IanSullivan01/SYS255-01-Spring/assets/97916039/53e1163d-399e-465a-80e1-456ef0bcfd4e)
 
+* Then I removed everyone's access and added Sales-Users access.
+
+![image](https://github.com/IanSullivan01/SYS255-01-Spring/assets/97916039/ea0cb840-f12c-4e2d-ab4b-2cea0d0f582f)
+
+
+# Creating a group policy mapped to the S:/ drive
+
+* In the group policy management console, I added a new GPO under the groups OU
+
+![image](https://github.com/IanSullivan01/SYS255-01-Spring/assets/97916039/dc99bfe7-845e-4b47-b253-853245e7f619)
+
+
+* Now I am creating a new mapped drive
+
+![image](https://github.com/IanSullivan01/SYS255-01-Spring/assets/97916039/0b5ff1a2-cfba-4f8a-9c05-e4ca5a79c098)
+![image](https://github.com/IanSullivan01/SYS255-01-Spring/assets/97916039/1e03b77b-89fc-4366-a2d0-48992a01d730)
+
+
+* I then targetted the Sales-Users group
+
+![image](https://github.com/IanSullivan01/SYS255-01-Spring/assets/97916039/24626b7e-a89c-4d84-8f12-a8d8b454be6a)
+![image](https://github.com/IanSullivan01/SYS255-01-Spring/assets/97916039/46e0f601-a5d7-4710-95c0-97627e941e6e)
+
+
+* 
 
