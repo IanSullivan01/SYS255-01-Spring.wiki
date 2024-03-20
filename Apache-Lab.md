@@ -1,5 +1,6 @@
 # Apache Lab
 **Learning about how to setup Apache server**
+
 **This lab took a little longer than expected. But I did learn a lot and everything was done well.**
 
 * First I changed the network to my own and then I went into nmtui to change the network configs to my own, as well as changing the hostname of the computer to web01-ian
